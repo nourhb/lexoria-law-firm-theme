@@ -2,6 +2,14 @@
 
 **Lexoria** is a prestigious WordPress block theme built for law firms and attorneys. Deep charcoal and gold design, consultation hero, practice area grids, case result stats, attorney profiles, client testimonials, FAQ accordion and free consultation CTAs — everything a modern firm needs to win clients online.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Theme preview render from the theme templates, patterns and styles. Photo placeholders stand in for the demo images, which are not included in this repository.
+
 - **Author:** Nour El Houda Bouajila
 - **Portfolio:** https://nour-el-houda-bouajila.rf.gd/
 - **GitHub:** https://github.com/Nourhb
